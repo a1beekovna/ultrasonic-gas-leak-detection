@@ -1,0 +1,5 @@
+leak_project/
+leak_project.zip
+.ipynb_checkpoints/
+__pycache__/
+*.wav
